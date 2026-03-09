@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TERMINAL // PROTOCOL_EXODUS</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+
+    <div id="game-container">
+        <main id="terminal">
+            <header class="terminal-header">
+                <div id="location-tag">> SYSTEM_READY</div>
+                <div id="status-tag" class="pulse">INTEGRITY: 100%</div>
+            </header>
+
+            <div id="display-area">
+                <div class="room-info">
+                    <h2 id="room-name">BOOTING...</h2>
+                    <div id="room-desc"></div>
+                </div>
+                <div id="interaction-zone"></div>
+            </div>
+        </main>
+
+        <aside id="sidebar">
+            <div class="panel code-panel">
+                <h3>[ ACCESS_KEY ]</h3>
+                <div id="code-tracker">
+                    <span id="frag-1" class="code-slot">??</span>
+                    <span class="code-dash">-</span>
+                    <span id="frag-2" class="code-slot">??</span>
+                    <span class="code-dash">-</span>
+                    <span id="frag-3" class="code-slot">????</span>
+                </div>
+            </div>
+            <div class="panel inv-panel">
+                <h3>[ STORAGE ]</h3>
+                <ul id="inv-list"></ul>
+            </div>
+            <div class="panel log-panel">
+                <h3>[ LOGS ]</h3>
+                <div id="logs"></div>
+            </div>
+        </aside>
+    </div>
+
+    <div id="modal-overlay" class="hidden">
+        <div id="modal-content">
+            <h2 id="modal-title">SUB_SYSTEM_ACTIVE</h2>
+            <div id="modal-canvas">
+                <canvas id="arcade-screen" width="400" height="300"></canvas>
+            </div>
+            <p id="modal-desc" style="color: #888; font-size: 0.9rem; margin-bottom: 10px;"></p>
+            <div id="modal-controls"></div>
+        </div>
+    </div>
+
+    <script src="engine.js"></script>
+</body>
+</html>
